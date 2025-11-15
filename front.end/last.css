@@ -1,0 +1,24 @@
+h3{
+    color:black;
+        font-size:70px;
+        text-align: center;
+        
+    }
+    h3:hover{
+        background-color: blueviolet;
+    }
+p{
+    color:blue;
+    font-size:30px;
+}
+body{
+   text-align: center; 
+}
+table{
+    color: red;
+}
+p1{
+  color: peru;  
+  font-size:30px ;
+
+}
